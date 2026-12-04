@@ -31,6 +31,7 @@ Then follow [Set up the workspace](https://github.com/Jeffi-ERP/.github/blob/mai
 
 | Stage | Check | Command (from the workspace root) |
 |---|---|---|
+| PR checks (after `ok-to-test`) | Conventions | `node scripts/check-conventions.mjs --repo packages` |
 | PR checks (after `ok-to-test`) | Type check · cli | `npx tsc --noEmit -p packages/cli/tsconfig.json` |
 | PR checks (after `ok-to-test`) | Type check · services | `npm run typecheck:services` |
 | PR checks (after `ok-to-test`) | Unit tests · cli | `npx vitest run --project cli` |
