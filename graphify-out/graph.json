@@ -4312,7 +4312,6 @@
 {"relation":"calls","context":"call","confidence":"EXTRACTED","source_location":"L55","source":"tests_design_test_cls","target":"tests_design_test_node","source_file":"packages/site-blocks/tests/design.test.ts"},
 {"relation":"calls","context":"call","confidence":"EXTRACTED","source_location":"L27","source":"tests_design_test_el","target":"tests_design_test_lit","source_file":"packages/site-blocks/tests/design.test.ts"},
 {"relation":"calls","context":"call","confidence":"EXTRACTED","source_location":"L51","source":"tests_design_test_kids","target":"tests_design_test_node","source_file":"packages/site-blocks/tests/design.test.ts"},
-{"relation":"calls","context":"call","confidence":"INFERRED","confidence_score":0.8,"source_location":"L49","source":"tests_design_test_node","target":"src_design_findnode","source_file":"packages/site-blocks/tests/design.test.ts"},
 {"relation":"calls","context":"call","confidence":"INFERRED","confidence_score":0.8,"source_location":"L61","source":"tests_design_test_roundtrip","target":"src_design_applyop","source_file":"packages/site-blocks/tests/design.test.ts"},
 {"relation":"calls","context":"call","confidence":"EXTRACTED","source_location":"L31","source":"tests_design_test_tree","target":"tests_design_test_el","source_file":"packages/site-blocks/tests/design.test.ts"},
 {"relation":"calls","context":"call","confidence":"EXTRACTED","source_location":"L32","source":"tests_design_test_tree","target":"tests_design_test_text","source_file":"packages/site-blocks/tests/design.test.ts"},
